@@ -1,3 +1,4 @@
+Add the following to the `config.lua`
 ```lua
 [2] = { -- Change this number to the next index in your array
         label = "LS Water & Power", -- Label for your convenience
