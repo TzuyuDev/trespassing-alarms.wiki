@@ -7,7 +7,7 @@ Created by Nikki#9699
 
 https://streamable.com/g9z7ux
 
-# INTRODUCTION
+# Introduction
 
 - A resource where polyzones are setup to protect an area
 - Specific Jobs can be ignored (Changeable in config.lua) (If left empty it will always trigger)
