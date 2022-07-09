@@ -1,5 +1,3 @@
-# Example of the config.lua
-
 ```lua
 Config = {}
 
