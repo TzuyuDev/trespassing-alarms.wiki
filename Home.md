@@ -1,5 +1,3 @@
-## Trespassing Alarms Wiki
-
 # QB-Core Trespassing Alarms
 A system to create polyzones, with a given chance to alert police on trespassing  
 Created by Nikki#9699
